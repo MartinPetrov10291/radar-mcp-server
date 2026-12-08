@@ -32,6 +32,13 @@
   "author": "Martin Petrov <support@radarbg.com>",
   "license": "MIT",
   "homepage": "https://radarbg.com/mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Radarbg/radar-mcp-server.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Radarbg/radar-mcp-server/issues"
+  },
   "engines": {
     "node": ">=18"
   }

@@ -8,7 +8,9 @@
  *   2. Pure x402 pay-per-call (Base USDC via https://radarbg.com/mcp/x402):
  *        npx -y @martinpython/radar-mcp-x402 --x402
  */
+import path from "node:path";
 import readline from "node:readline";
+import { pathToFileURL } from "node:url";
 
 export function resolveConfig(argv = process.argv.slice(2), env = process.env) {
   const useX402 = argv.includes("--x402") || env.RADAR_X402 === "1" || env.RADAR_X402 === "true";
@@ -45,7 +47,11 @@ export async function forwardJsonRpc(line, cfg, fetchImpl = globalThis.fetch) {
     if (res.status === 202 || res.status === 204) return null;
     const text = await res.text();
     if (!text.trim()) return null;
-    return text.trim();
+    try {
+      return JSON.stringify(JSON.parse(text));
+    } catch {
+      return text.replace(/\r?\n/g, " ").trim();
+    }
   } catch (err) {
     if (parsed && parsed.id !== undefined && parsed.id !== null) {
       return JSON.stringify({
@@ -67,7 +73,7 @@ async function main() {
   }
 }
 
-if (import.meta.url === `file://${process.argv[1]}`) {
+if (process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.argv[1])).href) {
   main().catch((e) => {
     process.stderr.write(`radar-mcp-x402 fatal: ${e?.message || e}\n`);
     process.exit(1);
