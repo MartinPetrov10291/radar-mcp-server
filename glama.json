@@ -1,0 +1,13 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "maintainers": ["Radarbg"],
+  "name": "radar-agent-tools",
+  "title": "Radar Agent Tools — 317+ Crypto, Finance, Web & Security APIs",
+  "description": "Remote Streamable HTTP MCP server exposing 317+ deterministic (<1s) tools: Polymarket vs Kalshi arbitrage, Base anti-honeypot new pools, 7-chain ERC-20 safety, DeFiLlama yields, EVM smart money, IBAN/EU VAT/ISO 20022/SWIFT/NACHA/Bacs/e-invoices, SEC EDGAR XBRL, GLEIF LEI, web-to-Markdown, domain/DNS/SSL/headers audits, AI-agent readiness, and 316k+ ATS hiring signals. Free preview tier + zero-signup x402 USDC pay-per-call (/mcp/x402).",
+  "url": "https://radarbg.com/mcp",
+  "x402Url": "https://radarbg.com/mcp/x402",
+  "transport": "streamable-http",
+  "homepage": "https://radarbg.com/apis",
+  "wellKnown": "https://radarbg.com/.well-known/mcp.json",
+  "erc8004": "https://radarbg.com/.well-known/erc8004.json"
+}

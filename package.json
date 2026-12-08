@@ -1,0 +1,38 @@
+{
+  "name": "@martinpython/radar-mcp-x402",
+  "version": "1.0.0",
+  "description": "Zero-dependency MCP stdio bridge for Radar's 335+ business, crypto/DeFi pre-trade risk, web security, and compliance tools — supports free quota, MetaMask USDC API keys (/pay-usdc), and x402 pay-per-call Base USDC (/mcp/x402).",
+  "type": "module",
+  "bin": {
+    "radar-mcp-x402": "./bin.mjs"
+  },
+  "main": "bin.mjs",
+  "files": [
+    "bin.mjs",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "x402",
+    "usdc",
+    "base",
+    "metamask",
+    "ai-agents",
+    "claude-desktop",
+    "cursor",
+    "defi",
+    "token-security",
+    "eu-vat",
+    "kyb"
+  ],
+  "author": "Martin Petrov <support@radarbg.com>",
+  "license": "MIT",
+  "homepage": "https://radarbg.com/mcp",
+  "engines": {
+    "node": ">=18"
+  }
+}
