@@ -1,7 +1,7 @@
 {
   "name": "@martinpython/radar-mcp-x402",
   "version": "1.0.0",
-  "description": "Zero-dependency MCP stdio bridge for Radar's 335+ business, crypto/DeFi pre-trade risk, web security, and compliance tools — supports free quota, MetaMask USDC API keys (/pay-usdc), and x402 pay-per-call Base USDC (/mcp/x402).",
+  "description": "Zero-dependency MCP stdio bridge for Radar's 876+ deterministic B2B, compliance, crypto/DeFi & prediction-market tools — supports compact 20-tool /mcp/x402-core, free quota, $5 Card/USDC Prepaid Pass (/pay-usdc), and 5-chain x402 USDC pay-per-call.",
   "type": "module",
   "bin": {
     "radar-mcp-x402": "./bin.mjs"
