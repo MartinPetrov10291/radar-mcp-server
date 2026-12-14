@@ -1,7 +1,7 @@
 {
   "name": "@martinpython/radar-mcp-x402",
-  "version": "1.0.0",
-  "description": "Zero-dependency MCP stdio bridge for Radar's 876+ deterministic B2B, compliance, crypto/DeFi & prediction-market tools — supports compact 20-tool /mcp/x402-core, free quota, $5 Card/USDC Prepaid Pass (/pay-usdc), and 5-chain x402 USDC pay-per-call.",
+  "version": "1.0.1",
+  "description": "Zero-dependency MCP stdio bridge for Radar's 1,000+ deterministic B2B, compliance, crypto/DeFi, web security & prediction-market tools — supports compact --core mode, free quota, $5 Card/USDC Prepaid Pass (/micropay), and x402 USDC pay-per-call.",
   "type": "module",
   "bin": {
     "radar-mcp-x402": "./bin.mjs"
@@ -11,11 +11,15 @@
     "bin.mjs",
     "README.md"
   ],
+  "publishConfig": {
+    "access": "public"
+  },
   "scripts": {
     "test": "node test.mjs"
   },
   "keywords": [
     "mcp",
+    "mcp-server",
     "model-context-protocol",
     "x402",
     "usdc",
@@ -23,11 +27,16 @@
     "metamask",
     "ai-agents",
     "claude-desktop",
+    "claude-code",
     "cursor",
+    "windsurf",
     "defi",
     "token-security",
+    "polymarket",
     "eu-vat",
-    "kyb"
+    "kyb",
+    "sanctions",
+    "sepa"
   ],
   "author": "Martin Petrov <support@radarbg.com>",
   "license": "MIT",
