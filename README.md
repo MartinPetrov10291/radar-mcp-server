@@ -15,6 +15,11 @@ Zero-dependency stdio-to-Streamable-HTTP bridge and remote MCP server exposing *
 - **`ai-structured-extract` (`$0.004/call`):** Fetch any public URL or pass raw text → strict validated JSON matching your schema/fields in 1 call (replaces Firecrawl Extract + OpenAI).
 - **`serp-live-search` (`$0.003/call`):** Live web search returning ranked titles, URLs, snippets & optional AI-grounded answer with citations.
 - **`ai-audio-transcribe` (`$0.005/call`):** Whisper Large v3 Turbo speech-to-text from any audio URL or base64 clip + optional bullet summary in <1s.
+- **`ai-translate-rewrite` (`$0.002/call`):** DeepL-grade translation, rewrite, and proofreading preserving Markdown/HTML tags.
+- **`ai-invoice-receipt-parse` (`$0.005/call`):** Parse invoices/receipts into strict accounting JSON (vendor, VAT ID, IBAN, line items, GL) with automatic math verification ([live tester](https://radarbg.com/invoice-ai)).
+- **`ai-contract-risk-audit` (`$0.01/call`):** Scan NDAs, MSAs, and freelance contracts for red-flag clauses + 0–100 risk score & copy-paste redlines ([live tester](https://radarbg.com/contract-ai)).
+
+> **Ready-to-Use Integrations:** Download 1-click **n8n templates**, **Google Sheets formulas (`=RADAR_EXTRACT`, `=RADAR_TRANSLATE`, `=RADAR_ASK`)**, or run `npx @martinpython/radar-ai` at **[radarbg.com/ai-gateway](https://radarbg.com/ai-gateway)**.
 
 ## Additional Deterministic Tool Packs (1,100+ Live Tools)
 
