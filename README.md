@@ -19,7 +19,7 @@ Zero-dependency stdio-to-Streamable-HTTP bridge and remote MCP server exposing *
 - **`ai-invoice-receipt-parse` (`$0.005/call`):** Parse invoices/receipts into strict accounting JSON (vendor, VAT ID, IBAN, line items, GL) with automatic math verification ([live tester](https://radarbg.com/invoice-ai)).
 - **`ai-contract-risk-audit` (`$0.01/call`):** Scan NDAs, MSAs, and freelance contracts for red-flag clauses + 0–100 risk score & copy-paste redlines ([live tester](https://radarbg.com/contract-ai)).
 
-> **Ready-to-Use Integrations:** Download 1-click **n8n templates**, **Google Sheets formulas (`=RADAR_EXTRACT`, `=RADAR_TRANSLATE`, `=RADAR_ASK`)**, or run `npx @martinpython/radar-ai` at **[radarbg.com/ai-gateway](https://radarbg.com/ai-gateway)**.
+> **Ready-to-Use Integrations:** Download 1-click **n8n templates**, **Google Sheets formulas (`=RADAR_EXTRACT`, `=RADAR_TRANSLATE`, `=RADAR_ASK`)**, or run the zero-config CLI: **`npx @martinpython/radar-ai`** (Node) / **`pip install radarbg-ai && radar-ai`** (Python) at **[radarbg.com/ai-gateway](https://radarbg.com/ai-gateway)**.
 
 ## Additional Deterministic Tool Packs (1,100+ Live Tools)
 
