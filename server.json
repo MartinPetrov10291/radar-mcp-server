@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Radarbg/radar-mcp-server",
+  "description": "1,100+ deterministic pay-per-call data & intelligence tools across 10 curated niche packs: KYB/sanctions, EU VAT, 45-country customs landed cost, openFDA recalls, Polymarket/perps alpha, Solana RugCheck, and Shodan/SSL/email security.",
+  "repository": {
+    "url": "https://github.com/Radarbg/radar-mcp-server",
+    "source": "github"
+  },
+  "version": "1.2.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@martinpython/radar-mcp-x402",
+      "version": "1.2.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://radarbg.com/mcp/x402-core"
+    }
+  ]
+}
