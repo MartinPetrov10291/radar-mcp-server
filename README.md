@@ -1,14 +1,22 @@
-# Radar Agent Tools — MCP Server (876+ Deterministic APIs & Compact 20-Tool Core)
+# Radar Agent Tools — MCP Server (AI LLM, Whisper, JSON Extract, Live SERP + 1,100+ APIs)
 
 [![MCP Streamable HTTP](https://img.shields.io/badge/MCP-Streamable%20HTTP-blue)](https://radarbg.com/mcp/x402-core)
+[![Free Trial Key](https://img.shields.io/badge/Free%20Trial-100%20Calls%20(No%20Card)-brightgreen)](https://radarbg.com/x402)
 [![x402 USDC](https://img.shields.io/badge/x402-5--Chain%20USDC%20%2B%20Card%20%245%20Pass-green)](https://radarbg.com/micropay)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-Zero-dependency stdio-to-Streamable-HTTP bridge and remote MCP server exposing **876+ sub-500ms deterministic tools** across **10 niches** from official open and on-chain sources — no LLM hallucinations, pure decision-ready JSON.
+Zero-dependency stdio-to-Streamable-HTTP bridge and remote MCP server exposing **Must-Pay AI & Web Gateway tools** (OpenAI-compatible LLM inference, Whisper Large v3 Turbo speech-to-text, URL-to-JSON structured extraction, live Web SERP + grounded answers) alongside **1,100+ sub-500ms deterministic tools** — no monthly subscriptions required.
 
-> **Tip for Claude Desktop / Cursor / Windsurf:** Connect to **`https://radarbg.com/mcp/x402-core`** (20 curated Hero Loop tools) or a focused Niche Pack (`/mcp/x402-crypto`, `/mcp/x402-defi`, `/mcp/x402-b2b`, `/mcp/x402-compliance`, `/mcp/x402-bulk`) so your LLM context stays fast and clean!
+> **Start in 10 seconds (No Wallet, No Card):** Mint an instant **100-call free trial API key** (`POST https://radarbg.com/api/trial-key`) or connect Claude Desktop / Cursor / Windsurf directly to **`https://radarbg.com/mcp/x402-core`** (compact 24-tool pack).
 
-## What's Included (876+ Live Tools Across 10 Niches)
+## Flagship Must-Pay Gateway Tools (Top of `/mcp/x402-core`)
+
+- **`ai-chat-completions` (`$0.002/call`, OpenAI SDK drop-in `/x402/v1/chat/completions`):** Ultra-fast (<300ms) LLM inference (`gpt-oss-20b`, `gpt-oss-120b`, `qwen3.8-27b`) with zero API key or KYC.
+- **`ai-structured-extract` (`$0.004/call`):** Fetch any public URL or pass raw text → strict validated JSON matching your schema/fields in 1 call (replaces Firecrawl Extract + OpenAI).
+- **`serp-live-search` (`$0.003/call`):** Live web search returning ranked titles, URLs, snippets & optional AI-grounded answer with citations.
+- **`ai-audio-transcribe` (`$0.005/call`):** Whisper Large v3 Turbo speech-to-text from any audio URL or base64 clip + optional bullet summary in <1s.
+
+## Additional Deterministic Tool Packs (1,100+ Live Tools)
 
 - **Crypto, DeFi & Prediction Markets:** live Polymarket vs Kalshi arbitrage spreads, Base anti-honeypot new DEX pools (GoPlus + DexScreener), single & 15-token bulk ERC-20 pre-trade safety audits, DeFiLlama yields, DEX pairs, Crypto Fear & Greed, and 5-chain EVM smart money / tx / contract checks.
 - **Banking, Payments & Compliance:** IBAN validation (89 SWIFT countries), EU VAT (30 countries), EU e-invoice validator (UBL 2.1 / CII / XRechnung / Peppol), ISO 20022 (`pacs.008`, `camt.052`, `pain.002`), SWIFT MT103/MT202, US NACHA ACH, UK Bacs Standard 18, GLEIF LEI lookup, and SEC EDGAR XBRL financials.
