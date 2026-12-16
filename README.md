@@ -83,6 +83,7 @@ Keep `RADAR_MCP_URL=https://radarbg.com/mcp` when using `RADAR_API_KEY` (free tr
   - Registry search: https://registry.modelcontextprotocol.io/v0/servers?search=Radarbg
 
 - **Glama MCP server listing & quality badge:** [glama.ai/mcp/servers/Radarbg/radar-mcp-server](https://glama.ai/mcp/servers/Radarbg/radar-mcp-server) — inspect the tool catalog and test the server online via [Glama MCP Inspector](https://glama.ai/mcp/inspector).
+- **Official Docker MCP Registry (PR open, verified metadata):** [docker/mcp-registry#9017](https://github.com/docker/mcp-registry/pull/9017) — remote `radar-agent-tools` on `https://radarbg.com/mcp` (streamable-http, 1,000+ tools, keyless free 5 calls/day or `X-API-Key` prepaid pass).
 - MCP metadata: https://radarbg.com/.well-known/mcp.json
 - Live Omni-Rail Micropayments Hub & Sandbox: https://radarbg.com/micropay
 - OpenAPI x402 catalog (1,100+ endpoints): https://radarbg.com/x402/openapi.json
