@@ -67,14 +67,31 @@ Real x402 demand came from autonomous agents polling these routes — turn any o
 
 A 15-min poller on a $0.05 bulk route costs **$144/mo** on x402 vs **$19/mo** with the Pro Pass. Verify any route's live price keyless: `curl -s -X POST https://radarbg.com/x402/<slug> -d '{}'`.
 
+**High-value Desk & Bulk endpoints (live 402 verified 2026-12-16):**
+
+```bash
+# $0.10/call — 4-source Accounts-Payable Desk audit: invoice text -> IBAN/BIC/SEPA + VAT + GLEIF LEI + OFAC/EU sanctions
+curl -s -X POST https://radarbg.com/x402/desk-financial-invoice-sepa-kyb-audit \
+  -H 'Content-Type: application/json' \
+  -d '{"invoice_text":"Invoice INV-2048 from Acme GmbH (DE123456789), IBAN DE89370400440532013000, EUR 4200.00"}'
+
+# $0.095/call — Polymarket vs Kalshi event-edge dossier (spread, liquidity, edge)
+curl -s -X POST https://radarbg.com/x402/desk-polymarket-kalshi-event-edge-dossier \
+  -H 'Content-Type: application/json' -d '{"topic":"Fed rate decision"}'
+
+# $0.08/call — Bulk global central-bank policy rates (up to 25 countries in one call)
+curl -s -X POST https://radarbg.com/x402/bulk-central-bank-rates-api \
+  -H 'Content-Type: application/json' -d '{"countries":["US","EU","GB","JP","CH"]}'
+```
+
 ## Quick Start
 
 ### Option 1 — Direct Remote Streamable HTTP (No Install, 10 Seconds)
 
 - **Free/key trial + $5 Prepaid Pass (X-API-Key, 1,100+ tools):** `https://radarbg.com/mcp` (mint a free 100-call key at `POST https://radarbg.com/api/trial-key`)
 - **Compact 20-Tool Hero Loop x402 MCP (PAYMENT-SIGNATURE x402 USDC, no key):** `https://radarbg.com/mcp/x402-core`
-- **Focused Niche MCP Packs:** `/mcp/x402-crypto`, `/mcp/x402-defi`, `/mcp/x402-b2b`, `/mcp/x402-compliance`, `/mcp/x402-ecommerce`, `/mcp/x402-bulk`
-- **Free preview + Prepaid API Key (`$5` Card or USDC, no subscription, 1,000+ calls):** `https://radarbg.com/pay-usdc` · Live sandbox: `https://radarbg.com/micropay`
+- **14 Focused Niche MCP Packs:** `/mcp/x402-crypto`, `/mcp/x402-defi`, `/mcp/x402-b2b`, `/mcp/x402-bulk`, `/mcp/x402-compliance`, `/mcp/x402-cyber`, `/mcp/x402-ecommerce`, `/mcp/x402-energy`, `/mcp/x402-gov`, `/mcp/x402-logistics`, `/mcp/x402-media`, `/mcp/x402-pharma`, `/mcp/x402-proptech`, `/mcp/x402-science` (full tool table below)
+- **Free preview + Prepaid API & MCP Pass (`$5` Card or USDC, no subscription, 2,500 calls / 30 days):** `https://radarbg.com/micropay?ref=readme-mcp` · card checkout: `https://radarbg.com/pay-usdc` · Live sandbox: `https://radarbg.com/micropay`
 - **Zero-signup pay-per-call x402 (5-Chain USDC: Base / Arbitrum / Polygon / Avalanche / Solana):** `https://radarbg.com/mcp/x402`
 
 ### Option 2 — Local Stdio Bridge (Claude Desktop / Cursor / Windsurf)
@@ -99,17 +116,18 @@ Keep `RADAR_MCP_URL=https://radarbg.com/mcp` when using `RADAR_API_KEY` (free tr
 ## Verification & Discovery
 
 - **Official MCP Registry (live, verified):**
-  - `io.github.Radarbg/x402-b2b@1.0.0` — 24 B2B tools (`https://radarbg.com/mcp/x402-b2b`)
-  - `io.github.Radarbg/x402-crypto@1.0.0` — 25 crypto/Prediction tools (`https://radarbg.com/mcp/x402-crypto`)
-  - `io.github.Radarbg/x402-defi@1.0.0` — 25 DeFi tools (`https://radarbg.com/mcp/x402-defi`)
-  - `io.github.Radarbg/x402-bulk@1.0.0` — 25 bulk 100-row batch tools (`https://radarbg.com/mcp/x402-bulk`)
+  - All 14 `io.github.Radarbg/x402-*` niche packs are live (`x402-{b2b,bulk,crypto,defi}@1.0.2`; the other 10 packs `@1.0.0`; full table below)
+  - `io.github.Radarbg/x402-b2b@1.0.2` — 24 B2B tools (`https://radarbg.com/mcp/x402-b2b`)
+  - `io.github.Radarbg/x402-bulk@1.0.2` — 25 bulk 100-row batch tools (`https://radarbg.com/mcp/x402-bulk`)
+  - `io.github.Radarbg/x402-crypto@1.0.2` — 25 crypto/Prediction tools (`https://radarbg.com/mcp/x402-crypto`)
+  - `io.github.Radarbg/x402-defi@1.0.2` — 25 DeFi tools (`https://radarbg.com/mcp/x402-defi`)
   - `com.radarbg/radar-mcp-x402@1.2.0` — compact 20-tool Hero Loop (`https://radarbg.com/mcp/x402-core`)
   - Registry search: https://registry.modelcontextprotocol.io/v0/servers?search=Radarbg
 
 - **Glama MCP server listing & quality badge:** [glama.ai/mcp/servers/Radarbg/radar-mcp-server](https://glama.ai/mcp/servers/Radarbg/radar-mcp-server) — inspect the tool catalog and test the server online via [Glama MCP Inspector](https://glama.ai/mcp/inspector).
 - **Official Docker MCP Registry (PR open, verified metadata):** [docker/mcp-registry#9017](https://github.com/docker/mcp-registry/pull/9017) — remote `radar-agent-tools` on `https://radarbg.com/mcp` (streamable-http, 1,000+ tools, keyless free 5 calls/day or `X-API-Key` prepaid pass).
 - MCP metadata: https://radarbg.com/.well-known/mcp.json
-- Live Omni-Rail Micropayments Hub & Sandbox: https://radarbg.com/micropay
+- Live Omni-Rail Micropayments Hub & Sandbox (`$5` = 2,500 API & MCP calls / 30 days): https://radarbg.com/micropay
 - OpenAPI x402 catalog (1,100+ endpoints): https://radarbg.com/x402/openapi.json
 - ERC-8004 Trustless Agent `#56886`: https://radarbg.com/.well-known/erc8004.json
 
@@ -156,4 +174,3 @@ Each niche pack is a curated Streamable-HTTP MCP endpoint (12–25 tools, fast `
 | `x402-proptech` | 23 | https://radarbg.com/mcp/x402-proptech |
 
 **#1 repeated paid route (2026-12-16):** `solana-token-rugcheck-liquidity-intel` ($0.005/call x402 on Base/Arb/Polygon/Avax/**Solana**, or 2,500 calls per $5 Prepaid Pass). 24/7 watchdog starter: https://github.com/Radarbg/solana-rug-watchdog
-
