@@ -20,7 +20,7 @@ Zero-dependency stdio-to-Streamable-HTTP bridge and remote MCP server exposing *
 > **24/7 repeat-buyer starter:** https://github.com/Radarbg/radar-x402-mcp-starter — zero-dep poller + `repeat-buyer-recipes.json` for the top recurring routes (crypto-fear-greed-market, email-auth, central-bank-rates-api, mortgage-rates-api, domain-intel, bulk-email-auth-audit).
 
 
-> **OpenAI SDK drop-in (LIVE, verified with official `openai` Python SDK 3.71.0):** `base_url = https://radar-openai-gateway.saft-validator.workers.dev/v1` with your `rk_...` trial key (free 100 calls: `POST https://radarbg.com/api/trial-key`). Supports `/v1/chat/completions` (incl. `stream: true`), `/v1/models`, `/v1/structured-extract`, `/v1/serp`, `/v1/ai-audio-transcribe`, with permissive CORS + `X-Radar-Quota-*` headers. Source: https://github.com/Radarbg/radar-openai-gateway
+> **OpenAI SDK drop-in (LIVE, verified with official `openai` Python SDK 3.71.0):** `base_url = https://radar-openai-gateway.saft-validator.workers.dev/v1` with your `rk_...` trial key (free 100 calls: `POST https://radarbg.com/api/trial-key`). Supports `/v1/chat/completions` (incl. `stream: true`), `/v1/models`, `/v1/structured-extract`, `/v1/serp`, `/v1/ai-audio-transcribe`, with permissive CORS + `X-Radar-Quota-*` headers. Source: https://github.com/Radarbg/radar-openai-gateway — now also **Whisper audio**: `POST /v1/audio/transcriptions` (OpenAI `client.audio.transcriptions.create(model="whisper-1", file=...)` multipart or `{"url":"..."}` JSON), verified live with the official `openai` Python SDK 3.71.0.
 
 
 ## Flagship Must-Pay Gateway Tools (Top of `/mcp/x402-core`)
