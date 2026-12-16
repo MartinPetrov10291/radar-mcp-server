@@ -7,7 +7,17 @@
 
 Zero-dependency stdio-to-Streamable-HTTP bridge and remote MCP server exposing **Must-Pay AI & Web Gateway tools** (OpenAI-compatible LLM inference, Whisper Large v3 Turbo speech-to-text, URL-to-JSON structured extraction, live Web SERP + grounded answers) alongside **1,100+ sub-500ms deterministic tools** — no monthly subscriptions required.
 
-> **Start in 10 seconds (No Wallet, No Card):** Mint an instant **100-call free trial API key** (`POST https://radarbg.com/api/trial-key`) or connect Claude Desktop / Cursor / Windsurf directly to **`https://radarbg.com/mcp/x402-core`** (compact 24-tool pack).
+> **Start in 10 seconds (No Wallet, No Card):** Mint an instant **100-call free trial API key** (`POST https://radarbg.com/api/trial-key`) and call **`https://radarbg.com/mcp`** with header `X-API-Key: rk_...` (or `https://radarbg.com/v1/<slug>`). **`/mcp/x402-core` and `/mcp/x402-*` are x402 USDC endpoints** — pass `PAYMENT-SIGNATURE`/`X-PAYMENT`; an `rk_` key sent there returns `-32002 Payment required`.
+>
+> **Which credential goes where (verified 2026-12-16):**
+> | Endpoint | Accepts |
+> |---|---|
+> | `https://radarbg.com/mcp` | `X-API-Key: rk_...` (free trial / $5 Prepaid Pass) **or** x402 USDC header |
+> | `https://radarbg.com/v1/<slug>` | `X-API-Key: rk_...` |
+> | `https://radarbg.com/mcp/x402-core` · `/mcp/x402-{crypto,defi,b2b,bulk}` · `/mcp/x402` | x402 USDC header only (no signup) |
+> | `https://radarbg.com/x402/<slug>` | x402 USDC header only |
+>
+> **24/7 repeat-buyer starter:** https://github.com/Radarbg/radar-x402-mcp-starter — zero-dep poller + `repeat-buyer-recipes.json` for the top recurring routes (crypto-fear-greed-market, email-auth, central-bank-rates-api, mortgage-rates-api, domain-intel, bulk-email-auth-audit).
 
 ## Flagship Must-Pay Gateway Tools (Top of `/mcp/x402-core`)
 
@@ -33,7 +43,8 @@ Zero-dependency stdio-to-Streamable-HTTP bridge and remote MCP server exposing *
 
 ### Option 1 — Direct Remote Streamable HTTP (No Install, 10 Seconds)
 
-- **Compact 20-Tool Hero Loop MCP (Recommended for Claude / Cursor / Windsurf):** `https://radarbg.com/mcp/x402-core`
+- **Free/key trial + $5 Prepaid Pass (X-API-Key, 1,100+ tools):** `https://radarbg.com/mcp` (mint a free 100-call key at `POST https://radarbg.com/api/trial-key`)
+- **Compact 20-Tool Hero Loop x402 MCP (PAYMENT-SIGNATURE x402 USDC, no key):** `https://radarbg.com/mcp/x402-core`
 - **Focused Niche MCP Packs:** `/mcp/x402-crypto`, `/mcp/x402-defi`, `/mcp/x402-b2b`, `/mcp/x402-compliance`, `/mcp/x402-ecommerce`, `/mcp/x402-bulk`
 - **Free preview + Prepaid API Key (`$5` Card or USDC, no subscription, 1,000+ calls):** `https://radarbg.com/pay-usdc` · Live sandbox: `https://radarbg.com/micropay`
 - **Zero-signup pay-per-call x402 (5-Chain USDC: Base / Arbitrum / Polygon / Avalanche / Solana):** `https://radarbg.com/mcp/x402`
@@ -55,7 +66,7 @@ Zero-dependency stdio-to-Streamable-HTTP bridge and remote MCP server exposing *
 }
 ```
 
-Set `RADAR_MCP_URL=https://radarbg.com/mcp/x402` for per-call x402 USDC settlement.
+Keep `RADAR_MCP_URL=https://radarbg.com/mcp` when using `RADAR_API_KEY` (free trial or $5 Prepaid Pass); set `RADAR_MCP_URL=https://radarbg.com/mcp/x402` only for per-call x402 USDC settlement without a key (the bridge auto-falls back to `/mcp` in key mode).
 
 ## Verification & Discovery
 
