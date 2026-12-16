@@ -1,4 +1,15 @@
 {
   "$schema": "https://glama.ai/mcp/schemas/server.json",
-  "maintainers": ["Radarbg"]
+  "maintainers": [
+    "Radarbg"
+  ],
+  "name": "radar-agent-tools",
+  "title": "Radar Agent Tools \u2014 1,100+ deterministic APIs + Pay-Per-Call AI Gateway (LLM, Whisper, JSON Extract, SERP)",
+  "description": "Remote Streamable HTTP MCP server exposing 1,100+ deterministic (<1s) tools plus a pay-per-call AI Gateway: chat completions ($0.002), URL-to-strict-JSON extract ($0.004), live Web SERP + grounded answer ($0.003), Whisper Large v3 Turbo transcription ($0.005), translate/rewrite ($0.002). 100 free calls via POST https://radarbg.com/api/trial-key (no card); then $5 USDC Prepaid Pass (2,500 calls, https://radarbg.com/pay-usdc?ref=glama), Card Basic EUR 9/mo, or EUR 99-149 Agency Bulk (https://radarbg.com/pricing?ref=glama). Also 14 niche packs at /mcp/x402-* (b2b, bulk, crypto, defi, compliance, ecommerce, pharma, logistics, cyber, gov, media, science, energy, proptech) and zero-signup x402 USDC pay-per-call.",
+  "url": "https://radarbg.com/mcp",
+  "x402Url": "https://radarbg.com/mcp/x402-core",
+  "transport": "streamable-http",
+  "homepage": "https://radarbg.com/ai-gateway?ref=glama",
+  "wellKnown": "https://radarbg.com/.well-known/mcp.json",
+  "erc8004": "https://radarbg.com/.well-known/erc8004.json"
 }
