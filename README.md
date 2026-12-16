@@ -1,5 +1,20 @@
 # Radar Agent Tools — MCP Server (AI LLM, Whisper, JSON Extract, Live SERP + 1,100+ APIs)
 
+## Quick start with `radar-x402` (PyPI) — 1,160+ pay-per-call x402 USDC APIs
+
+```bash
+pip install radar-x402
+radar-x402 call crypto-fear-greed-market --json '{"days":7}'   # live 200, no key
+radar-x402 catalog sepa --limit 10                               # live USD prices
+```
+
+- **$5 Prepaid Pass (2,500 calls / 30 days, card or USDC -> instant `rk_` key):** https://radarbg.com/micropay?ref=github-radar-x402-pypi
+- **Autonomous x402 Pass guide (5 USDC -> instant `rk_` key):** https://radarbg.com/static/reports/x402-pass-autopilot/index.html?ref=github-radar-x402-pypi
+- **1-call autonomous checkout — live 402 -> pay 5 USDC -> instant key:** `curl -i -X POST https://radarbg.com/x402/buy-api-pass-5?ref=github-radar-x402-pypi`
+- **MCP (Claude / Cursor, 1,000+ live APIs):** https://radarbg.com/mcp/x402-core?ref=github-radar-x402-pypi
+- **PyPI:** https://pypi.org/project/radar-x402/ · **npm:** https://www.npmjs.com/package/@martinpython/radar-x402
+
+
 <!-- mcp-1click-install:start -->
 ## Install Radar MCP in one click (1,105 tools)
 
