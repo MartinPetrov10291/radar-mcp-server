@@ -95,3 +95,27 @@ We build custom production MCP servers (Python FastMCP & TypeScript SDK, local `
 
 - **Order fixed-price on Fiverr (from $95):** https://www.fiverr.com/s/Zodlr2R
 - **All AI Engineering Services (MCP, GEO/llms.txt, Lovable/Cursor Fix, n8n):** https://radarbg.com/ai-services
+
+## Official MCP Registry packs (14 × `io.github.Radarbg/x402-*`, all $5 Pass–enabled)
+
+Each niche pack is a curated Streamable-HTTP MCP endpoint (12–25 tools, fast `tools/list`):
+
+| Pack | Tools | Endpoint |
+|---|---|---|
+| `x402-b2b` | 24 | https://radarbg.com/mcp/x402-b2b |
+| `x402-bulk` | 25 | https://radarbg.com/mcp/x402-bulk |
+| `x402-crypto` | 25 | https://radarbg.com/mcp/x402-crypto |
+| `x402-defi` | 25 | https://radarbg.com/mcp/x402-defi |
+| `x402-compliance` | 25 | https://radarbg.com/mcp/x402-compliance |
+| `x402-ecommerce` | 25 | https://radarbg.com/mcp/x402-ecommerce |
+| `x402-pharma` | 24 | https://radarbg.com/mcp/x402-pharma |
+| `x402-logistics` | 24 | https://radarbg.com/mcp/x402-logistics |
+| `x402-cyber` | 25 | https://radarbg.com/mcp/x402-cyber |
+| `x402-gov` | 25 | https://radarbg.com/mcp/x402-gov |
+| `x402-media` | 25 | https://radarbg.com/mcp/x402-media |
+| `x402-science` | 15 | https://radarbg.com/mcp/x402-science |
+| `x402-energy` | 12 | https://radarbg.com/mcp/x402-energy |
+| `x402-proptech` | 23 | https://radarbg.com/mcp/x402-proptech |
+
+**#1 repeated paid route (2026-12-16):** `solana-token-rugcheck-liquidity-intel` ($0.004/call x402 on Base/Arb/Polygon/Avax/**Solana**, or ~1,250 calls per $5 Prepaid Pass). 24/7 watchdog starter: https://github.com/Radarbg/solana-rug-watchdog
+
