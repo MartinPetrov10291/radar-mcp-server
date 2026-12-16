@@ -31,7 +31,7 @@ Zero-dependency stdio-to-Streamable-HTTP bridge and remote MCP server exposing *
 
 > **Ready-to-Use Integrations:** Download 1-click **n8n templates**, **Google Sheets formulas (`=RADAR_EXTRACT`, `=RADAR_TRANSLATE`, `=RADAR_ASK`)**, or run the zero-config CLI: **`npx @martinpython/radar-ai`** (Node) / **`pip install radarbg-ai && radar-ai`** (Python) at **[radarbg.com/ai-gateway](https://radarbg.com/ai-gateway)**.
 >
-> **n8n users:** install the official community node **`n8n-nodes-radarbg@0.2.0`** (`npm i n8n-nodes-radarbg`) — it exposes every AI Gateway operation (LLM Chat, Structured Extract, Live SERP, Whisper, Translate, Invoice, Contract) and **auto-mints a 100-call free trial key (`rk_...`) on first run** with zero signup, no card.
+> **n8n users:** install the official community node **`n8n-nodes-radarbg@0.2.1`** (`npm i n8n-nodes-radarbg`) — it exposes every AI Gateway operation (LLM Chat, Structured Extract, Live SERP, Whisper, Translate, Invoice, Contract) and **auto-mints a 100-call free trial key (`rk_...`) on first run** with zero signup, no card.
 
 ## Additional Deterministic Tool Packs (1,100+ Live Tools)
 
