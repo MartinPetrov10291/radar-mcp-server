@@ -191,3 +191,24 @@ RadarBG also ships 4 hosted Apify Actors in **pay-per-event** mode (standby `/mc
 - **Shodan & Cybersecurity MCP Server** — CVE, SSL, DNS, BGP audit: https://apify.com/martin10291/radar-cyber-devsecops-mcp
 
 All four with copy-paste `mcp.json`, curl examples and pricing: **https://radarbg.com/static/reports/apify-ppe-mcp-servers/index.html?ref=github-readme** — or use the same 30 tools instantly with a free 100-call key: `POST https://radarbg.com/api/trial-key` at `https://radarbg.com/mcp`.
+
+## Python client (PyPI) — `radarbg` 0.1.4
+
+```bash
+pip install radarbg
+```
+
+```python
+from radarbg import Client
+c = Client(api_key="rk_...")             # or RADARBG_API_KEY; free trial key: POST https://radarbg.com/api/trial-key
+print(c.call("crypto-fear-greed-market", days=1))
+```
+
+Pay-per-call x402 USDC (Base/Arbitrum/Polygon/Avalanche/Solana) with no signup, or a
+**$5 Prepaid Pass (2,500 calls / 30 days)** bought autonomously in one call:
+
+```bash
+curl -i -X POST "https://radarbg.com/x402/buy-api-pass-5?ref=github-radarbg-pypi"
+```
+
+Full autonomous guide: https://radarbg.com/static/reports/x402-pass-autopilot/index.html?ref=github-radarbg-pypi
