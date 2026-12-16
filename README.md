@@ -1,5 +1,26 @@
 # Radar Agent Tools — MCP Server (AI LLM, Whisper, JSON Extract, Live SERP + 1,100+ APIs)
 
+<!-- mcp-1click-install:start -->
+## Install Radar MCP in one click (1,105 tools)
+
+Hosted remote Streamable-HTTP MCP: **https://radarbg.com/mcp** — 1,105 deterministic tools (EU VAT/KYB, IBAN/SEPA, e-invoice, sanctions, crypto/DeFi, web ops). Free 5 calls/day per IP, 100-call free trial key, $5/$19 Prepaid Pass or EUR 99/mo Agency Bulk.
+
+```bash
+claude mcp add --transport http radar https://radarbg.com/mcp
+```
+
+- **Cursor 1-click:** cursor://anysphere.cursor-deeplink/mcp/install?name=radar&config=eyJ1cmwiOiJodHRwczovL3JhZGFyYmcuY29tL21jcCJ9
+- **VS Code 1-click:** vscode:mcp/install?%7B%22name%22%3A%22radar%22%2C%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A//radarbg.com/mcp%22%7D
+
+`mcp.json`:
+```json
+{"mcpServers": {"radar": {"type": "http", "url": "https://radarbg.com/mcp"}}}
+```
+
+Upgrade: [$5 Prepaid Pass](https://radarbg.com/micropay) · [$19 Pass](https://radarbg.com/micropay) · [EUR 99/mo Agency Bulk](https://radarbg.com/pricing#agency250) · [free 100-call key](https://radarbg.com/api/trial-key)
+<!-- mcp-1click-install:end -->
+
+
 
 > **Free ROI calculator (2026-12-16):** x402 per-call ($0.001–$0.10) vs one-time USDC Prepaid Pass ($5 = 2,500 calls · $19 = 25,000 · $49 = 100,000) vs €99/€149/mo Agency Bulk — see exact monthly cost, break-even and an instant free 100-call key: **https://radarbg.com/static/reports/ai-gateway-roi-calculator/index.html?ref=github-radar-mcp-server**
 
