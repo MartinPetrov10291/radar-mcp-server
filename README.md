@@ -44,6 +44,29 @@ Zero-dependency stdio-to-Streamable-HTTP bridge and remote MCP server exposing *
 - **Banking, Payments & Compliance:** IBAN validation (89 SWIFT countries), EU VAT (30 countries), EU e-invoice validator (UBL 2.1 / CII / XRechnung / Peppol), ISO 20022 (`pacs.008`, `camt.052`, `pain.002`), SWIFT MT103/MT202, US NACHA ACH, UK Bacs Standard 18, GLEIF LEI lookup, and SEC EDGAR XBRL financials.
 - **Web, Security & Hiring Intelligence:** URL-to-clean-Markdown extraction, RSS/Atom feeds, website contact finder, domain/RDAP/DNS/SSL/DMARC-SPF/HTTP headers/JS-CVE security audits, AI-agent website readiness score (0–100), Terraform HCL cloud security scan, B2B lead/KYB verification, airport METAR, and 316,000+ live ATS job postings.
 
+## Live Paid Winners & 24/7 Agent Pollers (verified 2026-12-16)
+
+Real x402 demand came from autonomous agents polling these routes — turn any one into a 24/7 poller:
+
+| Route | Live x402 | Paid proof | Ready-to-run 24/7 poller |
+|---|---|---|---|
+| `solana-token-rugcheck-liquidity-intel` | $0.005/call | 10 paid calls in 4 min (0xca728…) | [Radarbg/solana-rug-watchdog](https://github.com/Radarbg/solana-rug-watchdog) |
+| `bulk-solana-token-rug-check` (15 mints) | $0.05/call | paid today + sibling bulk routes | same repo `--bulk` |
+| `bulk-evm-wallet-current-pnl-holdings`, `-portfolios`, `-historical-transfers`, `bulk-evm-holders-concentration` | $0.05/call each | 4 paid bulk calls (0x171d…) | [Radarbg/evm-whale-watchdog](https://github.com/Radarbg/evm-whale-watchdog) |
+| `crypto-fear-greed-market` | $0.002/call | 7 paid calls (Solana + Base) | [Radarbg/radar-x402-mcp-starter](https://github.com/Radarbg/radar-x402-mcp-starter) |
+
+**Full tutorial:** [24/7 Solana Rugcheck + Bulk EVM Whale Watchdog Bots with x402 or a $5 Prepaid Pass](https://dev.to/martinpython/247-solana-rugcheck-bulk-evm-whale-watchdog-bots-with-x402-or-a-5-prepaid-pass-2dj3)
+
+**Prepaid Pass vs per-call x402** (one `rk_` key works on `/v1/<slug>` + `/mcp`; 1 quota unit per call, failed calls free):
+
+| Pass | Price (one-time USDC) | Calls / 30d | Effective cost | Link |
+|---|---|---|---|---|
+| Trial Pass | $5 | 2,500 | $0.0020/call | [pay-usdc](https://radarbg.com/pay-usdc?ref=github-radar-mcp-server) · `POST /x402/buy-api-pass-5` |
+| Pro Pass | $19 | 25,000 | $0.00076/call | `POST /x402/buy-api-pass-19` |
+| Desk Bot Pass | $49 | 100,000 | $0.00049/call | `POST /x402/buy-api-pass-49` |
+
+A 15-min poller on a $0.05 bulk route costs **$144/mo** on x402 vs **$19/mo** with the Pro Pass. Verify any route's live price keyless: `curl -s -X POST https://radarbg.com/x402/<slug> -d '{}'`.
+
 ## Quick Start
 
 ### Option 1 — Direct Remote Streamable HTTP (No Install, 10 Seconds)
