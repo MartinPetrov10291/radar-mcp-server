@@ -1,35 +1,28 @@
-# Smithery configuration for RadarBG Agent Tools (1,100+ deterministic APIs · /mcp/x402-core + 10 niche packs)
-startCommand:
-  type: stdio
-  configSchema:
-    type: object
-    properties:
-      radarApiKey:
-        type: string
-        default: ""
-        description: "Optional RadarBG API key (leave empty for 5 free calls/day/IP; grab a $5 no-subscription Prepaid Pass via Card or USDC at https://radarbg.com/micropay)."
-      niche:
-        type: string
-        default: "core"
-        enum: ["core", "compliance", "ecommerce", "pharma", "proptech", "logistics", "media", "b2b", "crypto", "defi", "bulk"]
-        description: "Curated MCP tool pack to load (default: core = 20 fastest sub-500ms tools)."
-      useX402:
-        type: boolean
-        default: true
-        description: "Set true (recommended) to route to https://radarbg.com/mcp/x402-<niche> (pay-per-call USDC/MPP or $5 Prepaid Pass)."
-  commandFunction: |-
-    (config) => ({
-      command: "node",
-      args: ["/app/bin.mjs"],
-      env: {
-        RADAR_API_KEY: config.radarApiKey || "",
-        RADAR_X402: config.useX402 !== false ? "true" : "false",
-        RADAR_MCP_URL: config.useX402 !== false
-          ? `https://radarbg.com/mcp/x402-${config.niche || "core"}`
-          : "https://radarbg.com/mcp"
-      }
-    })
-  exampleConfig:
-    radarApiKey: ""
-    niche: "core"
-    useX402: true
+# Smithery configuration for Radar Agent Tools (1,100+ deterministic APIs + AI Gateway)
+runtime: "remote"
+url: "https://radarbg.com/mcp"
+transport: "streamable-http"
+name: "radar-agent-tools"
+displayName: "Radar Agent Tools — 1,100+ APIs + Pay-Per-Call AI Gateway"
+description: "Remote Streamable HTTP MCP server: 1,100+ deterministic <1s tools (Polymarket/Kalshi, DeFi yields, 7-chain ERC-20 safety, EU VAT/IBAN/SEPA/e-invoices, SEC EDGAR, GLEIF LEI, DNS/SPF/DMARC, 316k+ ATS hiring signals) plus pay-per-call AI Gateway tools (LLM chat $0.002, URL-to-strict-JSON $0.004, live Web SERP $0.003, Whisper v3 Turbo $0.005, translate $0.002). 100 free calls via POST https://radarbg.com/api/trial-key (no card). Top up with $5 USDC Prepaid Pass (https://radarbg.com/pay-usdc?ref=smithery), Card Basic EUR 9/mo, or Agency Bulk EUR 99-149 (https://radarbg.com/pricing?ref=smithery). 14 niche packs: /mcp/x402-{b2b,bulk,crypto,defi,compliance,ecommerce,pharma,logistics,cyber,gov,media,science,energy,proptech}."
+homepage: "https://radarbg.com/ai-gateway?ref=smithery"
+categories:
+  - "finance"
+  - "crypto"
+  - "web-scraping"
+  - "security"
+  - "developer-tools"
+  - "artificial-intelligence"
+tags:
+  - "x402"
+  - "usdc"
+  - "ai-gateway"
+  - "llm"
+  - "whisper"
+  - "json-extract"
+  - "serp"
+  - "iban"
+  - "vat"
+  - "iso20022"
+  - "sec-edgar"
+  - "dns-security"
