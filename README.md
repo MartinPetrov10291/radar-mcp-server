@@ -65,6 +65,8 @@ Real x402 demand came from autonomous agents polling these routes — turn any o
 | Pass | Price (one-time USDC) | Calls / 30d | Effective cost | Link |
 |---|---|---|---|---|
 | Trial Pass | $5 | 2,500 | $0.0020/call | [pay-usdc](https://radarbg.com/pay-usdc?ref=github-radar-mcp-server) · `POST /x402/buy-api-pass-5` |
+
+- **Autonomous x402 pass checkout guide (live-tested, 5 chains, +20% ref):** https://radarbg.com/static/reports/x402-pass-autopilot/index.html?ref=github-radar-mcp-server — one-call `POST /x402/buy-api-pass-5` returns a live `rk_...` key after USDC settlement.
 | Pro Pass | $19 | 25,000 | $0.00076/call | `POST /x402/buy-api-pass-19` |
 | Desk Bot Pass | $49 | 100,000 | $0.00049/call | `POST /x402/buy-api-pass-49` |
 
