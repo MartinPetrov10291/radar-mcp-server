@@ -59,6 +59,14 @@ Set `RADAR_MCP_URL=https://radarbg.com/mcp/x402` for per-call x402 USDC settleme
 
 ## Verification & Discovery
 
+- **Official MCP Registry (live, verified):**
+  - `io.github.Radarbg/x402-b2b@1.0.0` — 24 B2B tools (`https://radarbg.com/mcp/x402-b2b`)
+  - `io.github.Radarbg/x402-crypto@1.0.0` — 25 crypto/Prediction tools (`https://radarbg.com/mcp/x402-crypto`)
+  - `io.github.Radarbg/x402-defi@1.0.0` — 25 DeFi tools (`https://radarbg.com/mcp/x402-defi`)
+  - `io.github.Radarbg/x402-bulk@1.0.0` — 25 bulk 100-row batch tools (`https://radarbg.com/mcp/x402-bulk`)
+  - `com.radarbg/radar-mcp-x402@1.2.0` — compact 20-tool Hero Loop (`https://radarbg.com/mcp/x402-core`)
+  - Registry search: https://registry.modelcontextprotocol.io/v0/servers?search=Radarbg
+
 - MCP metadata: https://radarbg.com/.well-known/mcp.json
 - Live Omni-Rail Micropayments Hub & Sandbox: https://radarbg.com/micropay
 - OpenAPI x402 catalog (876+ endpoints): https://radarbg.com/x402/openapi.json
