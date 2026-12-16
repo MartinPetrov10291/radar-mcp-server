@@ -78,9 +78,10 @@ Keep `RADAR_MCP_URL=https://radarbg.com/mcp` when using `RADAR_API_KEY` (free tr
   - `com.radarbg/radar-mcp-x402@1.2.0` — compact 20-tool Hero Loop (`https://radarbg.com/mcp/x402-core`)
   - Registry search: https://registry.modelcontextprotocol.io/v0/servers?search=Radarbg
 
+- **Glama MCP server listing & quality badge:** [glama.ai/mcp/servers/Radarbg/radar-mcp-server](https://glama.ai/mcp/servers/Radarbg/radar-mcp-server) — inspect the tool catalog and test the server online via [Glama MCP Inspector](https://glama.ai/mcp/inspector).
 - MCP metadata: https://radarbg.com/.well-known/mcp.json
 - Live Omni-Rail Micropayments Hub & Sandbox: https://radarbg.com/micropay
-- OpenAPI x402 catalog (876+ endpoints): https://radarbg.com/x402/openapi.json
+- OpenAPI x402 catalog (1,100+ endpoints): https://radarbg.com/x402/openapi.json
 - ERC-8004 Trustless Agent `#56886`: https://radarbg.com/.well-known/erc8004.json
 
 ## Tests
