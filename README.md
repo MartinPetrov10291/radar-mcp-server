@@ -1,5 +1,6 @@
 # Radar Agent Tools — MCP Server (AI LLM, Whisper, JSON Extract, Live SERP + 1,100+ APIs)
 
+> **🔥 #1 Solana-paid x402 route (2026-12-16):** `crypto-fear-greed-market` ($0.002/call, 7 paid calls from 3 Solana wallets) — ready 15-min GitHub Actions poller (`crypto-fear-greed-poller.yml`) + 22 verified recipes in [Radarbg/x402-poller-starter](https://github.com/Radarbg/x402-poller-starter) and [Radarbg/radar-x402-mcp-starter](https://github.com/Radarbg/radar-x402-mcp-starter). $5 Prepaid Pass = 2,500 calls: https://radarbg.com/pay-usdc?ref=github-fear-greed-poller
 [![MCP Streamable HTTP](https://img.shields.io/badge/MCP-Streamable%20HTTP-blue)](https://radarbg.com/mcp/x402-core)
 [![Free Trial Key](https://img.shields.io/badge/Free%20Trial-100%20Calls%20(No%20Card)-brightgreen)](https://radarbg.com/x402)
 [![x402 USDC](https://img.shields.io/badge/x402-5--Chain%20USDC%20%2B%20Card%20%245%20Pass-green)](https://radarbg.com/micropay)
