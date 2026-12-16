@@ -1,5 +1,6 @@
 # Radar Agent Tools — MCP Server (AI LLM, Whisper, JSON Extract, Live SERP + 1,100+ APIs)
 
+> **🔥 #1 Solana-paid x402 route (2026-12-16):**  ($0.002/call, 7 paid calls from 3 Solana wallets) — ready 15-min GitHub Actions poller () + 22 verified recipes in [Radarbg/x402-poller-starter](https://github.com/Radarbg/x402-poller-starter) and [Radarbg/radar-x402-mcp-starter](https://github.com/Radarbg/radar-x402-mcp-starter). $5 Prepaid Pass = 2,500 calls: https://radarbg.com/pay-usdc?ref=github-fear-greed-poller
 [![MCP Streamable HTTP](https://img.shields.io/badge/MCP-Streamable%20HTTP-blue)](https://radarbg.com/mcp/x402-core)
 [![Free Trial Key](https://img.shields.io/badge/Free%20Trial-100%20Calls%20(No%20Card)-brightgreen)](https://radarbg.com/x402)
 [![x402 USDC](https://img.shields.io/badge/x402-5--Chain%20USDC%20%2B%20Card%20%245%20Pass-green)](https://radarbg.com/micropay)
@@ -106,7 +107,7 @@ We build custom production MCP servers (Python FastMCP & TypeScript SDK, local `
 
 - **Paid x402 winners to mirror / cross-link (2026-12-15/16):** `website-contact-finder-api` ($0.006/call; public emails, E.164 phones, 15 socials, contact/imprint pages, EU/CH VAT IDs from up to 20 company sites) https://radarbg.com/apis/website-contact-finder-api?ref=github-radar-mcp-server and `uk-ons-macro-economic-datasets-api` ($0.002/call; official UK ONS CPIH inflation / GDP / labour-market dataset metadata + release dates) https://radarbg.com/apis/uk-ons-macro-economic-datasets-api?ref=github-radar-mcp-server. Batch equivalents: `bulk-website-contact-finder` (10 sites, $0.05) and `bulk-b2b-work-email-finder` (25 leads, $0.05); recipes in https://github.com/Radarbg/radar-x402-mcp-starter (`repeat-buyer-recipes.json`, 22 recipes).
 - **EVM Whale Watchdog** — zero-dep poller for the 4 `bulk-evm-*` routes (`bulk-evm-wallet-current-pnl-holdings`, `bulk-evm-wallet-portfolios`, `bulk-evm-wallet-historical-transfers`, `bulk-evm-holders-concentration`; $0.05/call x402 or 1 quota call on a $5/$19/$49 Prepaid Pass): https://github.com/Radarbg/evm-whale-watchdog · [gist](https://gist.github.com/Radarbg/600a34f5cc9570f847cac8ee961f5bdb). On MCP, `bulk_evm_wallet_portfolios` and `bulk_wallet_smart_money_scan` (in `/mcp/x402-bulk`) cover wallet/whale scans; `pnl`, `transfers` and `holders` are REST-only (`/v1/<slug>` with `X-API-Key`, or `/x402/<slug>`).
-- **Solana Rug Watchdog** — `solana-token-rugcheck-liquidity-intel` ($0.004/call) + `--bulk` 15 mints ($0.05): https://github.com/Radarbg/solana-rug-watchdog
+- **Solana Rug Watchdog** — `solana-token-rugcheck-liquidity-intel` ($0.005/call) + `--bulk` 15 mints ($0.05): https://github.com/Radarbg/solana-rug-watchdog
 
 $5 Prepaid Pass (2,500 calls/30d, USDC): https://radarbg.com/pay-usdc?ref=github-evm-whale-watchdog · x402 instant key checkout: `POST https://radarbg.com/x402/buy-api-pass-5` · $19/$49: `-19` / `-49` · Agency Bulk €99/€149 per month: https://radarbg.com/pricing?ref=github-evm-whale-watchdog#agency250
 
@@ -131,5 +132,5 @@ Each niche pack is a curated Streamable-HTTP MCP endpoint (12–25 tools, fast `
 | `x402-energy` | 12 | https://radarbg.com/mcp/x402-energy |
 | `x402-proptech` | 23 | https://radarbg.com/mcp/x402-proptech |
 
-**#1 repeated paid route (2026-12-16):** `solana-token-rugcheck-liquidity-intel` ($0.004/call x402 on Base/Arb/Polygon/Avax/**Solana**, or ~1,250 calls per $5 Prepaid Pass). 24/7 watchdog starter: https://github.com/Radarbg/solana-rug-watchdog
+**#1 repeated paid route (2026-12-16):** `solana-token-rugcheck-liquidity-intel` ($0.005/call x402 on Base/Arb/Polygon/Avax/**Solana**, or 2,500 calls per $5 Prepaid Pass). 24/7 watchdog starter: https://github.com/Radarbg/solana-rug-watchdog
 
