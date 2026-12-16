@@ -1,6 +1,6 @@
 {
   "name": "@martinpython/radar-mcp-x402",
-  "version": "1.0.1",
+  "version": "1.2.0",
   "description": "Zero-dependency MCP stdio bridge for Radar's 1,000+ deterministic B2B, compliance, crypto/DeFi, web security & prediction-market tools — supports compact --core mode, free quota, $5 Card/USDC Prepaid Pass (/micropay), and x402 USDC pay-per-call.",
   "type": "module",
   "bin": {

@@ -15,7 +15,7 @@ import path from "node:path";
 import readline from "node:readline";
 import { fileURLToPath } from "node:url";
 
-export const VERSION = "1.0.1";
+export const VERSION = "1.2.0";
 
 const DEFAULT_TIMEOUT_MS = 60_000;
 const RETRYABLE_METHODS = new Set([
