@@ -19,6 +19,10 @@ Zero-dependency stdio-to-Streamable-HTTP bridge and remote MCP server exposing *
 >
 > **24/7 repeat-buyer starter:** https://github.com/Radarbg/radar-x402-mcp-starter — zero-dep poller + `repeat-buyer-recipes.json` for the top recurring routes (crypto-fear-greed-market, email-auth, central-bank-rates-api, mortgage-rates-api, domain-intel, bulk-email-auth-audit).
 
+
+> **OpenAI SDK drop-in (LIVE, verified with official `openai` Python SDK 3.71.0):** `base_url = https://radar-openai-gateway.saft-validator.workers.dev/v1` with your `rk_...` trial key (free 100 calls: `POST https://radarbg.com/api/trial-key`). Supports `/v1/chat/completions` (incl. `stream: true`), `/v1/models`, `/v1/structured-extract`, `/v1/serp`, `/v1/ai-audio-transcribe`, with permissive CORS + `X-Radar-Quota-*` headers. Source: https://github.com/Radarbg/radar-openai-gateway
+
+
 ## Flagship Must-Pay Gateway Tools (Top of `/mcp/x402-core`)
 
 - **`ai-chat-completions` (`$0.002/call`, OpenAI SDK drop-in `/x402/v1/chat/completions`):** Ultra-fast (<300ms) LLM inference (`gpt-oss-20b`, `gpt-oss-120b`, `qwen3.8-27b`) with zero API key or KYC.
