@@ -101,6 +101,13 @@ We build custom production MCP servers (Python FastMCP & TypeScript SDK, local `
 - **Order fixed-price on Fiverr (from $95):** https://www.fiverr.com/s/Zodlr2R
 - **All AI Engineering Services (MCP, GEO/llms.txt, Lovable/Cursor Fix, n8n):** https://radarbg.com/ai-services
 
+## 24/7 EVM whale & Solana rug pollers (for the bulk routes agents pay for)
+
+- **EVM Whale Watchdog** — zero-dep poller for the 4 `bulk-evm-*` routes (`bulk-evm-wallet-current-pnl-holdings`, `bulk-evm-wallet-portfolios`, `bulk-evm-wallet-historical-transfers`, `bulk-evm-holders-concentration`; $0.05/call x402 or 1 quota call on a $5/$19/$49 Prepaid Pass): https://github.com/Radarbg/evm-whale-watchdog · [gist](https://gist.github.com/Radarbg/600a34f5cc9570f847cac8ee961f5bdb). On MCP, `bulk_evm_wallet_portfolios` and `bulk_wallet_smart_money_scan` (in `/mcp/x402-bulk`) cover wallet/whale scans; `pnl`, `transfers` and `holders` are REST-only (`/v1/<slug>` with `X-API-Key`, or `/x402/<slug>`).
+- **Solana Rug Watchdog** — `solana-token-rugcheck-liquidity-intel` ($0.004/call) + `--bulk` 15 mints ($0.05): https://github.com/Radarbg/solana-rug-watchdog
+
+$5 Prepaid Pass (2,500 calls/30d, USDC): https://radarbg.com/pay-usdc?ref=github-evm-whale-watchdog · x402 instant key checkout: `POST https://radarbg.com/x402/buy-api-pass-5` · $19/$49: `-19` / `-49` · Agency Bulk €99/€149 per month: https://radarbg.com/pricing?ref=github-evm-whale-watchdog#agency250
+
 ## Official MCP Registry packs (14 × `io.github.Radarbg/x402-*`, all $5 Pass–enabled)
 
 Each niche pack is a curated Streamable-HTTP MCP endpoint (12–25 tools, fast `tools/list`):
