@@ -253,3 +253,33 @@ Full autonomous guide: https://radarbg.com/static/reports/x402-pass-autopilot/in
 
 ---
 **New — x402 Loop-Buyer Starter (15% USDC rev-share):** run a 24/7 poller on the x402 routes agents actually pay for ([solana-token-rugcheck-liquidity-intel](https://radarbg.com/x402/solana-token-rugcheck-liquidity-intel) $0.005, [crypto-fear-greed-market](https://radarbg.com/x402/crypto-fear-greed-market) $0.002) and send `X-Radar-Ref: <wallet>` to earn **15% USDC rev-share** (auto-payout at $10). Repo: https://github.com/Radarbg/x402-loop-buyer-starter · Guide: https://radarbg.com/static/reports/x402-loop-buyer-flywheel/index.html?ref=github-loop-buyer · Free 100-call key: https://radarbg.com/api/trial-key?ref=github-loop-buyer · $5 Pass (2,500 calls): https://radarbg.com/pay-usdc?ref=github-loop-buyer · EUR 99/mo Agency Bulk: https://radarbg.com/pricing?ref=github-loop-buyer#agency250
+
+## Keyword-named MCP Registry packs (26 focused `io.github.Radarbg/*` listings, searchable by tool intent)
+
+The Official MCP Registry search matches server **name** substrings — so each high-intent query below resolves to a focused Radar listing that points at a live `/mcp/x402-*` endpoint (all accept the $5 Prepaid Pass = 2,500 calls/30d, or zero-signup x402 USDC pay-per-call).
+
+| Agent search query | Registry listing | Live endpoint |
+|---|---|---|
+| `solana`, `poller` | `io.github.Radarbg/solana-x402-poller` | https://radarbg.com/mcp/x402-crypto |
+| `rugcheck`, `solana` | `io.github.Radarbg/solana-rugcheck` | https://radarbg.com/mcp/x402-crypto |
+| `fear-greed` | `io.github.Radarbg/crypto-fear-greed` | https://radarbg.com/mcp/x402-crypto |
+| `polymarket`, `kalshi`, `arbitrage` | `io.github.Radarbg/polymarket-kalshi-arbitrage` | https://radarbg.com/mcp/x402-crypto |
+| `funding-rate` | `io.github.Radarbg/funding-rate-arbitrage` | https://radarbg.com/mcp/x402-crypto |
+| `predictions`, `kalshi` | `io.github.Radarbg/prediction-markets-odds` | https://radarbg.com/mcp/x402-crypto |
+| `whale` | `io.github.Radarbg/whale-tracker` | https://radarbg.com/mcp/x402-crypto |
+| `defi-yield`, `yield` | `io.github.Radarbg/defi-yield-pools` | https://radarbg.com/mcp/x402-defi |
+| `erc20` | `io.github.Radarbg/erc20-token-scanner` | https://radarbg.com/mcp/x402-defi |
+| `b2b`, `lead-enrichment` | `io.github.Radarbg/b2b-lead-enrichment` | https://radarbg.com/mcp/x402-b2b |
+| `lead-scraper` | `io.github.Radarbg/lead-scraper` | https://radarbg.com/mcp/x402-b2b |
+| `email-finder` | `io.github.Radarbg/work-email-finder` | https://radarbg.com/mcp/x402-b2b |
+| `contact-finder` | `io.github.Radarbg/website-contact-finder` | https://radarbg.com/mcp/x402-b2b |
+| `spf`, `email-auth` | `io.github.Radarbg/email-auth-deliverability` · `io.github.Radarbg/spf-dmarc-check` | https://radarbg.com/mcp/x402-b2b |
+| `company-search`, `kyb` | `io.github.Radarbg/company-search` | https://radarbg.com/mcp/x402-compliance |
+| `gleif` | `io.github.Radarbg/gleif-lei-lookup` | https://radarbg.com/mcp/x402-compliance |
+| `eu-compliance`, `nis2` | `io.github.Radarbg/eu-compliance-nis2` | https://radarbg.com/mcp/x402-compliance |
+| `sanctions` | `io.github.Radarbg/sanctions-screening` | https://radarbg.com/mcp/x402-compliance |
+| `iban`, `vat` | `io.github.Radarbg/iban-vat-invoice` | https://radarbg.com/mcp/x402-media |
+| `customs` | `io.github.Radarbg/customs-landed-cost` | https://radarbg.com/mcp/x402-ecommerce |
+| `tariff` | `io.github.Radarbg/hs-code-tariff` | https://radarbg.com/mcp/x402-ecommerce |
+
+**Clone locally from the Registry:** `npx -y @martinpython/radar-mcp-x402` or remote `https://radarbg.com/mcp/x402-core` · **Free 100-call trial key (no card):** `curl -s -X POST https://radarbg.com/api/trial-key` · **$5 Prepaid Pass (2,500 calls/30d):** https://radarbg.com/pay-usdc?ref=github-radar-mcp-server · **Instant x402 key checkout:** `POST https://radarbg.com/x402/buy-api-pass-5` · **Agency Bulk €99/mo:** https://radarbg.com/pricing?ref=github-radar-mcp-server#agency250
