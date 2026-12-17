@@ -1,5 +1,7 @@
 # Radar Agent Tools — MCP Server (AI LLM, Whisper, JSON Extract, Live SERP + 1,100+ APIs)
 
+[![Listed on MCPMails Open Directory](https://mcpmails.com/directory/badge/radarbg-agent-tools.svg)](https://mcpmails.com/directory/radarbg-agent-tools)
+
 ## Quick start with `radar-x402` (PyPI) — 1,160+ pay-per-call x402 USDC APIs
 
 ```bash
