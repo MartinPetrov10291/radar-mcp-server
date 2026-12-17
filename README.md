@@ -35,6 +35,29 @@ curl -s -X POST https://radarbg.com/mcp/x402-core \
 Full 1,105-tool server: `claude mcp add --transport http radar https://radarbg.com/mcp` · Free 100-call key: `curl -s -X POST https://radarbg.com/api/trial-key?ref=gh-radar-mcp-server -H 'Content-Type: application/json' -d '{"email":"you@example.com"}'`
 <!-- devrel-x402core-basic:end -->
 
+<!-- devrel-quota-unblock:start -->
+## Hit `429 monthly_quota` or `429 free_daily_quota_reached`? Keep your key — unblock in 10 seconds
+
+The 429 body already carries the exact upgrade links. Nothing changes in your code: the same `rk_...` key stays valid and keeps working on `/mcp`, `/mcp/x402-*` and `/v1/<slug>`.
+
+| Your 429 `code` | What it means | Fastest 1-click unblock |
+|---|---|---|
+| `monthly_quota` | Used all free calls for the month | **EUR 4.99 30-Day Radar Pass (card, instant):** https://radarbg.com/pass?ref=github-mcp-quota · **$5 Prepaid Pass, 2,500 calls (USDC):** https://radarbg.com/pay-usdc?ref=github-mcp-quota · **EUR 9/mo Basic, 5,000 calls:** https://radarbg.com/pricing?ref=github-mcp-quota#basic |
+| `free_daily_quota_reached` | 5 free keyless calls/day per IP on a tool | Mint a 100-call key: `curl -s -X POST "https://radarbg.com/api/trial-key?ref=github-mcp-quota" -H 'Content-Type: application/json' -d '{"email":"you@company.com"}'` **or** pay per call x402: `https://radarbg.com/x402/<slug>` |
+| `rate_limit` | >plan calls/min | Retry after `Retry-After`; Agency Bulk (EUR 99/mo, 250k calls, 240–360 req/min) → https://radarbg.com/pricing?ref=github-mcp-quota#agency250 |
+
+```bash
+# Live-verified 2026-12-17: over-quota key returns this 429 (usage + resets, no data loss)
+# HTTP 429 {"ok":false,"error":"Monthly quota of 100 calls reached. Upgrade this key at https://radarbg.com/account (same key, no code change)","code":"monthly_quota","usage":{"used":100,"quota":100},"resets":"2027-01-01T00:00:00+02:00"}
+
+# 1) Check usage of your current key
+curl -s https://radarbg.com/v1/usage -H "X-API-Key: $RADAR_API_KEY"
+
+# 2) Upgrade the SAME key (no code change) — card pass / USDC pass / Basic or Agency plan
+open "https://radarbg.com/pass?ref=github-mcp-quota"
+```
+<!-- devrel-quota-unblock:end -->
+
 ## Quick start with `radar-x402` (PyPI) — 1,160+ pay-per-call x402 USDC APIs
 
 ```bash
