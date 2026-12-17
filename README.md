@@ -1,5 +1,14 @@
 # Radar Agent Tools — MCP Server (AI LLM, Whisper, JSON Extract, Live SERP + 1,100+ APIs)
 
+
+> **Start in 30 seconds — live-tested, no card needed.**
+> 
+> **1. Free 100-call key:** `curl -s -X POST "https://radarbg.com/api/trial-key?ref=gh-radar-mcp-server" -H 'Content-Type: application/json' -d '{"email":"you@company.com"}' | jq -r .apiKey`
+> 
+> **2. 1-click Basic pass (EUR 9/mo or EUR 11 once · 5,000 calls):** https://radarbg.com/pricing?ref=gh-radar-mcp-server#basic  ·  **$5 Prepaid API Pass (USDC, 2,500 calls):** https://radarbg.com/pay-usdc?ref=gh-radar-mcp-server  ·  **Agency Bulk EUR 99/mo (250k calls) / EUR 149/mo (500k calls):** https://radarbg.com/pricing?ref=gh-radar-mcp-server#agency250  ·  **Copy-paste curl examples:** https://radarbg.com/static/reports/api-buyer-quickstart/index.html?ref=gh-radar-mcp-server
+> 
+> **3. Works with any OpenAI SDK — `base_url="https://radarbg.com/v1"`.** Full MCP quickstart: https://radarbg.com/static/reports/mcp-quickstart-buyer-hub/index.html?ref=gh-radar-mcp-server
+
 [![Listed on MCPMails Open Directory](https://mcpmails.com/directory/badge/radarbg-agent-tools.svg)](https://mcpmails.com/directory/radarbg-agent-tools)
 
 
