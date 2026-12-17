@@ -283,3 +283,10 @@ The Official MCP Registry search matches server **name** substrings — so each 
 | `tariff` | `io.github.Radarbg/hs-code-tariff` | https://radarbg.com/mcp/x402-ecommerce |
 
 **Clone locally from the Registry:** `npx -y @martinpython/radar-mcp-x402` or remote `https://radarbg.com/mcp/x402-core` · **Free 100-call trial key (no card):** `curl -s -X POST https://radarbg.com/api/trial-key` · **$5 Prepaid Pass (2,500 calls/30d):** https://radarbg.com/pay-usdc?ref=github-radar-mcp-server · **Instant x402 key checkout:** `POST https://radarbg.com/x402/buy-api-pass-5` · **Agency Bulk €99/mo:** https://radarbg.com/pricing?ref=github-radar-mcp-server#agency250
+
+## Premium desk dossiers (proven paid x402 buyers)
+
+4 top-paid x402 desk dossiers ($0.095-$0.10/call, repeat wallets): AP invoice SEPA/KYB audit, Polymarket/Kalshi event edge, EVM proxy risk, Solana whale/rug — each one parallel call over live sources. Compare per-call vs $4.99 30-day Pass vs EUR 99/mo Agency and copy ready curl snippets:
+
+- https://radarbg.com/static/reports/desk-dossier-hub/index.html
+- Buyer guide (repeat-wallet bestsellers): https://radarbg.com/static/reports/x402-repeat-wallet-bestsellers/index.html
