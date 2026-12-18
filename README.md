@@ -42,7 +42,7 @@ The 429 body already carries the exact upgrade links. Nothing changes in your co
 
 | Your 429 `code` | What it means | Fastest 1-click unblock |
 |---|---|---|
-| `monthly_quota` | Used all free calls for the month | **EUR 4.99 30-Day Radar Pass (card, instant):** https://radarbg.com/pass?ref=github-mcp-quota · **$5 Prepaid Pass, 2,500 calls (USDC):** https://radarbg.com/pay-usdc?ref=github-mcp-quota · **EUR 9/mo Basic, 5,000 calls:** https://radarbg.com/pricing?ref=github-mcp-quota#basic |
+| `monthly_quota` | Used all free calls for the month | **EUR 9/mo Basic (or EUR 11 once, 5,000 API calls, card, instant):** https://radarbg.com/pricing?ref=github-mcp-quota#basic · **$5 Prepaid Pass, 2,500 calls (USDC):** https://radarbg.com/pay-usdc?ref=github-mcp-quota · **Agency Bulk EUR 99/mo, 250k calls:** https://radarbg.com/pricing?ref=github-mcp-quota#agency250 |
 | `free_daily_quota_reached` | 5 free keyless calls/day per IP on a tool | Mint a 100-call key: `curl -s -X POST "https://radarbg.com/api/trial-key?ref=github-mcp-quota" -H 'Content-Type: application/json' -d '{"email":"you@company.com"}'` **or** pay per call x402: `https://radarbg.com/x402/<slug>` |
 | `rate_limit` | >plan calls/min | Retry after `Retry-After`; Agency Bulk (EUR 99/mo, 250k calls, 240–360 req/min) → https://radarbg.com/pricing?ref=github-mcp-quota#agency250 |
 
@@ -53,8 +53,9 @@ The 429 body already carries the exact upgrade links. Nothing changes in your co
 # 1) Check usage of your current key
 curl -s https://radarbg.com/v1/usage -H "X-API-Key: $RADAR_API_KEY"
 
-# 2) Upgrade the SAME key (no code change) — card pass / USDC pass / Basic or Agency plan
-open "https://radarbg.com/pass?ref=github-mcp-quota"
+# 2) Unblock the SAME key (no code change): EUR 9/mo Basic card (or EUR 11 one-time) or $5 USDC Prepaid Pass
+curl -s -X POST "https://radarbg.com/buy/basic?ref=github-mcp-quota" -d "billing=once"
+# or USDC: POST https://radarbg.com/x402/buy-api-pass-5  |  or: open "https://radarbg.com/pricing?ref=github-mcp-quota#basic"
 ```
 <!-- devrel-quota-unblock:end -->
 
@@ -342,7 +343,7 @@ The Official MCP Registry search matches server **name** substrings — so each 
 
 ## Premium desk dossiers (proven paid x402 buyers)
 
-4 top-paid x402 desk dossiers ($0.095-$0.10/call, repeat wallets): AP invoice SEPA/KYB audit, Polymarket/Kalshi event edge, EVM proxy risk, Solana whale/rug — each one parallel call over live sources. Compare per-call vs $4.99 30-day Pass vs EUR 99/mo Agency and copy ready curl snippets:
+4 top-paid x402 desk dossiers ($0.095-$0.10/call, repeat wallets): AP invoice SEPA/KYB audit, Polymarket/Kalshi event edge, EVM proxy risk, Solana whale/rug — each one parallel call over live sources. Compare per-call vs EUR 9/mo Basic (EUR 11 one-time) vs $5 USDC Prepaid Pass vs EUR 99/mo Agency and copy ready curl snippets:
 
 - https://radarbg.com/static/reports/desk-dossier-hub/index.html
 - Buyer guide (repeat-wallet bestsellers): https://radarbg.com/static/reports/x402-repeat-wallet-bestsellers/index.html
